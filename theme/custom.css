@@ -1,0 +1,204 @@
+/* ModelPass antigravity 0.2.0. Generated from src/. See LICENSE and NOTICE. */
+body:not(.dark) {
+  --mp-canvas: #ffffff;
+  --mp-side: #f5f5f7;
+  --mp-panel: #ffffff;
+  --mp-raised: #eef0f4;
+  --mp-ink: #1d1d1f;
+  --mp-secondary: #414654;
+  --mp-muted: #5b6270;
+  --mp-line: #dfe2e9;
+  --mp-accent: #0066cc;
+  --mp-wash: #e6f1ff;
+  --mp-onAccent: #ffffff;
+  --mp-plus: #047857;
+  --mp-minus: #b42318;
+  --mp-skill: #6941c6;
+  --mp-warn: #8e4b08;
+  --mp-code: #f5f7fa;
+}
+body.dark {
+  --mp-canvas: #0e0f13;
+  --mp-side: #18191f;
+  --mp-panel: #1c1e26;
+  --mp-raised: #262a34;
+  --mp-ink: #f5f5f7;
+  --mp-secondary: #d2d6e0;
+  --mp-muted: #a9b1c0;
+  --mp-line: #343844;
+  --mp-accent: #60a5fa;
+  --mp-wash: #162c49;
+  --mp-onAccent: #0e0f13;
+  --mp-plus: #5fdbac;
+  --mp-minus: #ff918c;
+  --mp-skill: #c5a5ff;
+  --mp-warn: #f6bf60;
+  --mp-code: #171b23;
+}
+/* ModelPass rewrite. Host mappings and selectors adapted from suzhe-graphite 1.7.5 under Apache-2.0. See NOTICE. */
+html body:is(.dark, :not(.dark)) {
+  --mp-ui:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI Variable', 'PingFang SC', 'Microsoft YaHei UI',
+    sans-serif;
+  --mp-mono: 'Cascadia Mono', ui-monospace, Menlo, Consolas, monospace;
+  --font-sans: var(--mp-ui) !important;
+  --font-mono: var(--mp-mono) !important;
+  --background: var(--mp-canvas) !important;
+  --body-background: var(--mp-canvas) !important;
+  --content: var(--mp-canvas) !important;
+  --vscode-editor-background: var(--mp-canvas) !important;
+  --shell-canvas: var(--mp-canvas) !important;
+  --onyx-well: var(--mp-canvas) !important;
+  --ag-composer-tray-bg: var(--mp-canvas) !important;
+  --shell: var(--mp-side) !important;
+  --sidebar: var(--mp-side) !important;
+  --sidebar-strong: var(--mp-side) !important;
+  --vscode-sideBar-background: var(--mp-side) !important;
+  --onyx-frame: var(--mp-side) !important;
+  --card: var(--mp-panel) !important;
+  --card-strong: var(--mp-panel) !important;
+  --glass: var(--mp-panel) !important;
+  --popover: var(--mp-panel) !important;
+  --ag-composer-card-bg: var(--mp-panel) !important;
+  --accent: var(--mp-raised) !important;
+  --secondary: var(--mp-raised) !important;
+  --sidebar-muted: var(--mp-raised) !important;
+  --onyx-raised: var(--mp-raised) !important;
+  --muted: var(--mp-raised) !important;
+  --foreground: var(--mp-ink) !important;
+  --vscode-foreground: var(--mp-ink) !important;
+  --accent-foreground: var(--mp-ink) !important;
+  --code-foreground: var(--mp-ink) !important;
+  --popover-foreground: var(--mp-ink) !important;
+  --secondary-foreground: var(--mp-secondary) !important;
+  --muted-foreground: var(--mp-muted) !important;
+  --placeholder: var(--mp-muted) !important;
+  --syntax-comment: var(--mp-muted) !important;
+  --link: var(--mp-accent) !important;
+  --color-link: var(--mp-accent) !important;
+  --nux-focus-ring: var(--mp-accent) !important;
+  --syntax-function: var(--mp-accent) !important;
+  --border: var(--mp-line) !important;
+  --card-border: var(--mp-line) !important;
+  --sidebar-border: var(--mp-line) !important;
+  --sash-line: var(--mp-line) !important;
+  --glass-border: var(--mp-line) !important;
+  --card-edge: var(--mp-line) !important;
+  --ag-composer-tray-divider: var(--mp-line) !important;
+  --onyx-selected: var(--mp-wash) !important;
+  --success: var(--mp-plus) !important;
+  --color-success: var(--mp-plus) !important;
+  --syntax-inserted: var(--mp-plus) !important;
+  --syntax-string: var(--mp-plus) !important;
+  --error: var(--mp-minus) !important;
+  --color-error: var(--mp-minus) !important;
+  --syntax-deleted: var(--mp-minus) !important;
+  --warning: var(--mp-warn) !important;
+  --color-warning: var(--mp-warn) !important;
+  --syntax-number: var(--mp-warn) !important;
+  --syntax-keyword: var(--mp-skill) !important;
+  --code-background: var(--mp-code) !important;
+}
+html body:is(.dark, :not(.dark)) .agy-shell {
+  color: var(--mp-ink);
+  font-family: var(--mp-ui);
+}
+html body:is(.dark, :not(.dark)) [data-main-content-header] {
+  color: var(--mp-ink) !important;
+  box-shadow: inset 0 -1px var(--mp-line);
+}
+html body:is(.dark, :not(.dark)) :is(.bg-sidebar, [data-testid='sidebar-navigation-items']) {
+  background-color: var(--mp-side) !important;
+  color: var(--mp-secondary) !important;
+  font-family: var(--mp-ui);
+}
+html
+  body:is(.dark, :not(.dark))
+  :is(.bg-sidebar, [data-testid='sidebar-navigation-items'])
+  :is(button, a, [role='treeitem']):hover {
+  background-color: var(--mp-raised) !important;
+}
+html
+  body:is(.dark, :not(.dark))
+  :is(.bg-sidebar, [data-testid='sidebar-navigation-items'])
+  :is([aria-current='page'], [aria-current='true'], [aria-selected='true']) {
+  background-color: var(--mp-wash) !important;
+  color: var(--mp-accent) !important;
+  border-radius: 9px;
+  box-shadow: inset 3px 0 var(--mp-accent);
+}
+html body:is(.dark, :not(.dark)) .agy-user-bubble {
+  background-color: var(--mp-wash) !important;
+  color: var(--mp-ink) !important;
+  border-radius: 18px 18px 6px 18px !important;
+  overflow-wrap: anywhere;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] {
+  font-family: var(--mp-ui) !important;
+  color: var(--mp-ink) !important;
+  line-height: 1.72;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] :is(p, li) {
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] a {
+  color: var(--mp-accent) !important;
+  text-underline-offset: 0.2em;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] blockquote {
+  border-inline-start: 3px solid var(--mp-accent);
+  padding-inline-start: 1em;
+  color: var(--mp-secondary);
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] :is(pre, code) {
+  font-family: var(--mp-mono) !important;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] pre {
+  background-color: var(--mp-code) !important;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px var(--mp-line);
+  line-height: 1.6;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] :is(p, li, td) > code {
+  color: var(--mp-skill) !important;
+  border-radius: 5px;
+  padding: 0.08em 0.33em;
+  background-color: var(--mp-code) !important;
+}
+html body:is(.dark, :not(.dark)) [data-markdown-root] :is(th, td) {
+  border-color: var(--mp-line);
+  font-variant-numeric: tabular-nums;
+}
+html body:is(.dark, :not(.dark)) .surface-composer-card {
+  --ag-composer-card-bg: var(--mp-panel) !important;
+  --ag-send-btn-bg: var(--mp-accent) !important;
+  background-color: var(--mp-panel) !important;
+  color: var(--mp-ink) !important;
+  border-radius: 18px !important;
+  box-shadow:
+    0 0 0 1px var(--mp-line),
+    0 5px 16px #0310240a !important;
+}
+html body:is(.dark, :not(.dark)) .surface-composer-card:focus-within {
+  box-shadow:
+    0 0 0 1px var(--mp-accent),
+    0 0 0 4px var(--mp-wash) !important;
+}
+html body:is(.dark, :not(.dark)) .surface-composer-card [contenteditable='true'] {
+  caret-color: var(--mp-accent);
+  font-family: var(--mp-ui);
+}
+html body:is(.dark, :not(.dark)) .agy-shell :is(button, a):focus-visible {
+  outline: 2px solid var(--mp-accent) !important;
+  outline-offset: 2px;
+}
+html body:is(.dark, :not(.dark)) .agy-shell ::selection {
+  color: var(--mp-onAccent);
+  background: var(--mp-accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html body:is(.dark, :not(.dark)) .surface-composer-card {
+    transition: box-shadow 0.14s ease-out;
+  }
+}
